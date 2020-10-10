@@ -1,0 +1,1 @@
+_by [QPower Research](http://qpower-research.tech/), 2020_
