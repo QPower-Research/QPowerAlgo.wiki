@@ -1,1 +1,1 @@
-_by [QPower Research](http://qpower-research.tech/), 2020_
+_by [QPower Research](https://qpower-research.github.io/), 2022_
