@@ -1,4 +1,4 @@
-by [Syed Farhan Ahmad](https://born-2learn.github.io/)
+by [Syed Farhan Ahmad](https://born-2learn.github.io/)  
 VQCs are Hybrid Quantum Classical Machine Learning Architectures meant for Classification tasks using Quantum Computers.  
 
 # Variational Quantum Classifier
