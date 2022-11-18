@@ -7,6 +7,8 @@
     <img alt="Github All Contributors" src="https://img.shields.io/github/all-contributors/tesseractcoding/neoalgo"-->
 </p>
 
+The goal of this project is to have in a single place all possible quantum algorithms and programs - in multiple available frameworks. We aim to achieve this collaboratively, so feel free to contribute in any way you want, just make sure to follow the contribution guidelines
+
 ## Articles
 _links for articles on topics related to Quantum Computing_
 
